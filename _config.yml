@@ -23,7 +23,7 @@ email: info@selahcoffeespokane.com
 description: >- # this means to ignore newlines until "baseurl:"
   A vinyl cafe coming soon to the South Hill!  Hours: TBD
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # selahcoffeespokane.com
+url: "selahcoffeespokane.com"
 # twitter_username: jekyllrb
 # github_username:  jekyll
 
