@@ -1,0 +1,9 @@
+cat <<EOF > .gitignore
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+.DS_Store
+EOF
